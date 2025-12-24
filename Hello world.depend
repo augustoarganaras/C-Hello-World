@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1766525295 source:c:\users\augus\onedrive\documentos\code projects\c projects\hello world\01_variables.c
+	<stdio.h>
+	<stdlib.h>
+
+1766525320 source:c:\users\augus\onedrive\documentos\code projects\c projects\hello world\02_datatypes.c
+	<stdio.h>
+	<stdlib.h>
+
+1766525339 source:c:\users\augus\onedrive\documentos\code projects\c projects\hello world\03_printf.c
+	<stdio.h>
+	<stdlib.h>
+
+1743445502 source:c:\users\augus\onedrive\documentos\code projects\c projects\hello world\main.c
+	<stdio.h>
+	<stdlib.h>
+
